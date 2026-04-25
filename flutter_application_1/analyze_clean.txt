@@ -1,0 +1,7 @@
+Analyzing flutter_application_1...                              
+
+  error - The named parameter 'onPressed' isn't defined - lib\signin_page.dart:155:21 - undefined_named_parameter
+   info - The private field _obscureText could be 'final' - lib\signup_page.dart:12:8 - prefer_final_fields
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\signup_page.dart:37:52 - deprecated_member_use
+  error - The named parameter 'onPressed' isn't defined - lib\signup_page.dart:197:21 - undefined_named_parameter
+

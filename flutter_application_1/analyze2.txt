@@ -1,0 +1,8 @@
+﻿Analyzing flutter_application_1...                              
+
+  error - Target of URI doesn't exist: 'screens/splash_screen.dart' - lib\main.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: 'providers/cart_provider.dart' - lib\main.dart:5:8 - uri_does_not_exist
+  error - The method 'CartProvider' isn't defined for the type 'FashionStoreApp' - lib\main.dart:17:28 - undefined_method
+  error - The name 'SplashScreen' isn't a class - lib\main.dart:55:21 - creation_with_non_type
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
